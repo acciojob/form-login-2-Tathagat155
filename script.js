@@ -10,15 +10,11 @@ button.addEventListener("click",()=>{
 	let v2=input2.value.trim();
 	let v3=input3.value.trim();
 	let v4=input4.value.trim();
-	if(v1==""||v2==""||v3==""||v4=="") {
-		alert("Fill the input fields")	
-    button.style.backgroundColor = "";
-	   return;
-	}else{
+	
 		let msg="First Name: "+v1+" Last Name: "+v2+" Phone Number: "+v3+" Email ID: "+v4;
 	 alert(msg);
 		
     button.style.backgroundColor ="";
-	}
+
 	
 })
