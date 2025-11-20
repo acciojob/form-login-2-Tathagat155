@@ -17,7 +17,8 @@ button.addEventListener("click",()=>{
 	}else{
 		let msg="First Name: "+v1+" Last Name: "+v2+" Phone Number: "+v3+" Email ID: "+v4;
 	 alert(msg);
+		
+    button.style.backgroundColor ="";
 	}
 	
-    button.style.backgroundColor ="";
 })
