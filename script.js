@@ -13,7 +13,7 @@ button.addEventListener("click",()=>{
 		alert("Fill the input fields")
 	   return;
 	}else{
-		let msg="First Name: "+v1+" Last Name: "+v2+" Phone Number: "+v3+" Email ID:"+v4;
+		let msg="First Name: "+v1+" Last Name: "+v2+" Phone Number: "+v3+" Email ID: "+v4;
 	 alert(msg);
 	}
 })
